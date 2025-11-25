@@ -1,0 +1,25 @@
+body {
+font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+
+
+.card-title {
+font-weight: 700;
+}
+
+
+.card {
+border: 0;
+border-radius: 12px;
+}
+
+
+input:invalid {
+box-shadow: none; /* remove default red outline on some browsers */
+}
+
+
+/* small responsive tweak */
+@media (max-width: 576px) {
+.card-body { padding: 1rem; }
+}
